@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Records</title>
+  <style>
+    #music { font-family: Arial, sans-serif; text-align: center; }
+    #music img { width: 150px; height: 150px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+
+  <section id="music">
+    <img src="life-records-logo.jpg" alt="Life Records Logo">
+    <h2>Life Records</h2>
+    
+    <h3>Song 1</h3>
+    <audio controls>
+      <source src="song1.mp3" type="audio/mpeg">
+      Your browser doesn't support audio.
+    </audio>
+    <p><a href="song1.mp3" download>Download MP3</a></p>
+    
+    <h3>Song 2</h3>
+    <audio controls>
+      <source src="song2.mp3" type="audio/mpeg">
+      Your browser doesn't support audio.
+    </audio>
+    <p><a href="song2.mp3" download>Download MP3</a></p>
+    
+    <h3>Song 3</h3>
+    <audio controls>
+      <source src="song3.mp3" type="audio/mpeg">
+      Your browser doesn't support audio.
+    </audio>
+    <p><a href="song3.mp3" download>Download MP3</a></p>
+    
+    <h3>Song 4</h3>
+    <audio controls>
+      <source src="song4.mp3" type="audio/mpeg">
+      Your browser doesn't support audio.
+    </audio>
+    <p><a href="song4.mp3" download>Download MP3</a></p>
+    
+    <h3>Song 5</h3>
+    <audio controls>
+      <source src="song5.mp3" type="audio/mpeg">
+      Your browser doesn't support audio.
+    </audio>
+    <p><a href="song5.mp3" download>Download MP3</a></p>
+  </section>
+
+</body>
+</html>
